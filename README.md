@@ -36,3 +36,43 @@ Kofi Boateng (020****543): GHS 500.00
 
 ### In my README
 There is no setBalance() because the balance should only change through deposit, withdraw and transfer, which check the rules first. There is no getPin() because the PIN is secret and the class only needs to check whether an entered PIN is correct. If balance were public, any code could set it to any amount, even a negative one, without a PIN, ignoring the daily limit and without counting a transaction.
+
+
+## Question 2: Inheritance
+
+### How to run
+```
+cd q2-inheritance
+javac *.java
+java VehicleTest
+```
+
+### Output
+```
+Reg: GR-1234-24 | Capacity: 15 | Route: Madina - Circle
+Fare for 20 km: GHS 21.00
+Reg: GT-5678-23 | Capacity: 4 | A/C: Yes
+Fare for 20 km: GHS 48.00
+Reg: AS-9012-22 | Capacity: 45 | Company: STC
+Fare for 20 km: GHS 80.00
+Reg: GW-3456-25 | Capacity: 30 | Company: VIP | Wi-Fi: Yes
+Fare for 20 km: GHS 165.00
+```
+
+### In your README
+
+Class hierarchy:
+```
+Vehicle
+├── Trotro
+├── Taxi
+└── IntercityBus
+    └── VipBus
+```
+
+Compiler error when overriding getRegistrationNumber() in Taxi:
+```
+(paste your error here)
+```
+
+Explanation: getRegistrationNumber() is declared final in Vehicle, which means no subclass can override it. Taxi tried to replace it, so the compiler refused. This ensures every vehicle returns its registration number the same way.
