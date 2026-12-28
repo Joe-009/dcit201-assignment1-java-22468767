@@ -1,9 +1,10 @@
-# -dcit201-assignment1-java-22468767
 # DCIT 201 Assignment 1
 
 **Name:** Joel Nii Nortey Adumuah
+
 **Student ID:** 22468767
-**Repository:** (add link after uploading to GitHub)
+
+**Repository:** https://github.com/Joe-009/dcit201-assignment1-java-22468767
 
 ## Question 1: Encapsulation
 
